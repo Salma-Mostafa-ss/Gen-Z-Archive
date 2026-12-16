@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soundtracks & Gallery</title>
+  <link rel="stylesheet" href="../css/soundtracks.css" />
+</head>
+<body>
+  <div class="cloud-gallery-section">
+    <div class="gallery-inner">
+      <h1 class="gallery-title">SOUNDTRACKS & GALLERY</h1>
+
+      <div class="gallery-carousel">
+        <button class="g-arrow prev" id="gPrevBtn" aria-label="Previous">❮</button>
+
+        <div class="gallery-track-window">
+          <div class="gallery-cards" id="galleryCards"></div>
+        </div>
+
+        <button class="g-arrow next" id="gNextBtn" aria-label="Next">❯</button>
+      </div>
+
+      <div class="gallery-dots" id="galleryDots"></div>
+
+      <div class="mini-player" id="miniPlayer">
+        <button class="home-btn" type="button" onclick="window.location.href='index.html'">Home</button>
+        <span id="nowPlayingText">Click any card to play soundtrack</span>
+        <button id="togglePlayBtn" type="button">Play / Pause</button>
+      </div>
+    </div>
+  </div>
+  <div class="lyrics-panel" id="lyricsPanel" hidden>
+    <div class="Lyrice-panel-header">
+        <div class="track-meta">
+            <h2 id="panelTrackTitle">Track Title</h2>
+            <p id="panelTrackArtist">Artist</p>
+        </div>
+    </div>
+    <div class="panel-lyrics-list" id="panelLyricsList"></div>
+  </div>
+
+  <script src="../js/soundtracks.js"></script>
+</body>
+</html>

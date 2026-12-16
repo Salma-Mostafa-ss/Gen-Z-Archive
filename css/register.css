@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #1B1048;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  padding: 32px 6%;
+}
+
+.register-layout {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.form-side {
+  flex: 1;
+  max-width: 500px;
+  background: rgba(16, 11, 43, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  padding: 28px 24px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+.form-side h1 {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #C7BFFF;
+  margin-bottom: 22px;
+}
+
+.field-group {
+  margin-bottom: 16px;
+}
+
+.field-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.field-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.field-group input::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.field-group input:focus {
+  outline: none;
+  border-color: #7C6BFF;
+}
+
+.error-msg {
+  display: block;
+  min-height: 18px;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: #fda4af;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #5b4bff;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: #4938f5;
+}
+
+.form-status {
+  min-height: 20px;
+  margin-top: 10px;
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.switch-auth {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: #d6d0ff;
+}
+
+.switch-auth a {
+  color: #93c5fd;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.switch-auth a:hover {
+  text-decoration: underline;
+}
+
+.visual-side {
+  flex: 1;
+  max-width: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visual-side img {
+  width: 100%;
+  max-height: 78vh;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 900px) {
+  .register-layout {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .form-side {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .visual-side {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .visual-side img {
+    max-height: 300px;
+  }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="../css/spacecss.css">
+</head>
+<body>
+    <div class="top-nav">
+        <img src="../images/sapcetoon logo.png">
+        <a href="index.html">← Back to Home</a>
+    </div>
+
+    <div class="Planets">
+        <div class="action" onclick="openPopup('Action', 'أهلا بكم في أكشن كوكب الإثاره و الغموض', 'https://www.youtube.com/embed/a7oxpp2aw2k?si=BFrUFZdmsnmgpv2e', ['../images/power rangers.png', '../images/konan.png','../images/dragon ball.png'])">
+            <img src="../images/اكشن.png"> <p>Action</p>
+        </div>
+        <div class="zomorda" onclick="openPopup('Zomorda', 'أهلا بكم في كوكب زمردة كوكب الفتيات فقط','https://www.youtube.com/embed/1cPsPboQMaI?si=GUrc4YBysRdC9vZI', ['../images/مهرتي.jpg', '../images/كوكوتاما.jpeg', '../images/ريمي.jpeg'])">
+            <img src="../images/زمرده.png"><p>Zomorda</p>
+        </div>
+        <div class="advanture" onclick="openPopup('Adventure', 'أهلا بكم في كوكب مغامرات كوكب الخيال و التشويق', 'https://www.youtube.com/embed/OArvnQLhFS8?si=-8Ab-HjsLnypwro-', ['../images/فلونه.jpeg','../images/super wiings.png', '../images/القناص.png'])">
+            <img src="../images/مغامرات.png"><p>Adventure</p>
+        </div>
+        <div class="abjad" onclick="openPopup('Abjad', 'أهلا بكم في كوكب أبجد كوكب الأرقام و الحروف', 'https://www.youtube.com/embed/_Dv3-J_UkEI?si=gEZlfKHpMNLf7DOg', ['../images/ab1.png','../images/ab2.png','../images/ab3.png'])">
+            <img src="../images/ابجد.png"><p>Abjad</p>
+        </div>
+        <div class="sports" onclick="openPopup('Sports', 'أهلا بكم في رياضة كوكب التحدي و القوة', 'https://www.youtube.com/embed/89b915nw0q4?si=qLd6gqVw_BUqFJkp', ['../images/ابطال الكره.png', '../images/beybattle.png', '../images/blazing.png'])">
+            <img src="../images/رياضه.png"><p>Sport</p>
+        </div>
+        <div class="movies" onclick="openPopup('Movies', 'أهلا بكم في  كوكب أفلام كوكب من كل الألوان', 'https://www.youtube.com/embed/s1BUmSMDi60?si=n8iz1AGCPJ3TqcKz', ['../images/mo1.png','../images/mo2.png','../images/عهد الاصدقاء.png'])">
+            <img src="../images/افلام.png"><p>Movies</p>
+        </div>
+        <div class="comedy" onclick="openPopup('Comedy', 'أهلا بكم في الكوكب الضاحك كوكب الكوميديا','https://www.youtube.com/embed/1ksojnzT1TU?si=BYozAl517s_EvZh9', ['../images/pink.jpeg','../images/diraeman.jpg','../images/alvin.jpeg'])">
+            <img src="../images/كوميديا.png"><p>Comedy</p>
+        </div>
+        <div class="bonbon" onclick="openPopup('Bon Bon', 'أهلا بكم في بون بون كوكب الأبطال الكبار', 'https://www.youtube.com/embed/cjAAqPnHepo?si=2sL5phxJ4-_OTao0', ['../images/bo1.png','../images/bo2.png','../images/bo3.png'])">
+            <img src="../images/بون بون.png"><p>Bon Bon</p>
+        </div>
+    </div>
+
+    <div class="popup-bg" id="popupBg">
+        <div class="popup-box">
+            <button class="close-btn" onclick="closePopup()">X</button>
+            <iframe id="popupVideo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+            <h2 id="popupTitle"></h2>
+            <p id="popupText"></p>
+            <div class="popup-images" id="popupImages"></div>
+        </div>
+    </div>
+    <script src="../js/spacetoon.js"></script>
+</body>

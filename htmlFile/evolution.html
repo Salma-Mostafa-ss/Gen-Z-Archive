@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolution | GenZ Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #B5179E, #F72585);
+            min-height: 100vh;
+            color: white;
+            font-family: 'Outfit', sans-serif;
+            padding: 40px 20px;
+        }
+
+        
+        
+
+        .cartoon-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #f4f2f4; 
+            margin-bottom: 45px;
+        }
+
+        
+        .timeline-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        
+        .timeline-wrapper::before {
+            content: "";
+            position: absolute;
+            top: 97.5px; 
+            left: 2%;
+            right: 2%;
+            height: 4px;
+            background-color: #810c6b; 
+            z-index: 1;
+        }
+
+        
+        .era-item {
+            position: relative;
+            z-index: 2; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        
+        .oval-frame {
+            width: 160px;
+            height: 195px;
+            border-radius: 50%;
+            border: none;
+            background-color: #ffffff;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .oval-frame:hover {
+            transform: scale(1.08);
+        }
+
+        .oval-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        
+        .era-year {
+            margin-top: 15px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="text-white text-decoration-none fw-bold">&larr; Back to Home</a>
+
+        
+            <br>
+            <h2 class="cartoon-title">Strawberry Shortcake</h2>
+            <br><br>
+
+            <div class="timeline-wrapper">
+                
+                
+                <div class="era-item">
+                    <div class="oval-frame">
+                        <img src="../images/1980.png" alt="Strawberry Shortcake 1980">
+                    </div>
+                    <span class="era-year">1980</span>
+                </div>
+
+                
+                <div class="era-item">
+                    <div class="oval-frame">
+                        <img src="../images/2005.png" alt="Strawberry Shortcake 2005">
+                    </div>
+                    <span class="era-year">2005</span>
+                </div>
+
+                
+                <div class="era-item">
+                    <div class="oval-frame">
+                        <img src="../images/2007.png" alt="Strawberry Shortcake 2007">
+                    </div>
+                    <span class="era-year">2007</span>
+                </div>
+
+                
+                <div class="era-item">
+                    <div class="oval-frame">
+                        <img src="../images/2013.png" alt="Strawberry Shortcake 2013">
+                    </div>
+                    <span class="era-year">2013</span>
+                </div>
+
+                 <div class="era-item">
+                    <div class="oval-frame">
+                        <img src="../images/2023.png" alt="Strawberry Shortcake 2023">
+                    </div>
+                    <span class="era-year">2023</span>
+                </div>
+
+            </div>
+        
+    </div>
+
+</body>
+</html>

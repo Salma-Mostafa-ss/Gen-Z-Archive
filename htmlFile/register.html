@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account - Cartoon Archive</title>
+  <link rel="stylesheet" href="../css/register.css" />
+</head>
+<body>
+  <div class="register-layout">
+    <div class="form-side">
+      <h1>Create new account</h1>
+      <p class="subtitle">Register an account to save your favorites, game results, and quiz scores.</p>
+
+      <form id="registerForm" novalidate>
+        <div class="field-group">
+          <label for="regName">Name</label>
+          <input type="text" id="regName" placeholder="Your Name" />
+          <small class="error-msg" id="nameError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="regEmail">Your email</label>
+          <input type="email" id="regEmail" placeholder="example@gmail.com" />
+          <small class="error-msg" id="emailError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="regPassword">Your Password</label>
+          <input type="password" id="regPassword" placeholder="at least 6 letters" />
+          <small class="error-msg" id="passwordError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="regConfirmPassword">Confirm Your Password</label>
+          <input type="password" id="regConfirmPassword" placeholder="password" />
+          <small class="error-msg" id="confirmError"></small>
+        </div>
+
+        <button type="submit" class="submit-btn">create account</button>
+        <p class="form-status" id="registerStatus"></p>
+      </form>
+
+      <p class="switch-auth">
+        Do you already have an account? <a href="login.html">log in</a>
+      </p>
+    </div>
+
+    <div class="visual-side">
+      <img src="../images/register.jpeg" alt="Adventure Time Treehouse" />
+    </div>
+  </div>
+
+  <script src="../js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartoon Personality Quiz - Cartoon Archive</title>
+  <link rel="stylesheet" href="../css/personality_quiz.css" />
+</head>
+<body>
+  <div class="quiz-page">
+    <div class="quiz-top">
+      <a href="profile.html">← Back to Profile</a>
+      <a href="index.html">Home</a>
+    </div>
+
+    <div class="quiz-card">
+      <h1>Cartoon Personality Quiz</h1>
+      <p class="subtitle">Answer a few quick questions to find your closest cartoon match and save it to your profile.</p>
+
+      <form id="quizForm">
+        <div class="question-block">
+          <p class="question-title">1. When a tough challenge pops up, what do you do first?</p>
+          <label class="option-row">
+            <input type="radio" name="q1" value="Finn" required />
+            Jump right in with energy and figure it out on the go.
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q1" value="BMO" />
+            Keep things playful, creative, and calm with a clever trick.
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q1" value="Dexter" />
+            Break it down step by step and test a smart plan.
+          </label>
+        </div>
+
+        <div class="question-block">
+          <p class="question-title">2. Pick your ideal weekend vibe:</p>
+          <label class="option-row">
+            <input type="radio" name="q2" value="BMO" required />
+            Cozy games, music, and making something fun from scratch.
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q2" value="Finn" />
+            Exploring a new place or trying a bold adventure.
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q2" value="Dexter" />
+            Deep-diving into a project or learning how things work.
+          </label>
+        </div>
+
+        <div class="question-block">
+          <p class="question-title">3. What role do you usually play with friends?</p>
+          <label class="option-row">
+            <input type="radio" name="q3" value="Finn" required />
+            The loyal teammate who hypes everyone up.
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q3" value="Dexter" />
+            The strategist who spots details others miss.
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q3" value="BMO" />
+            The imaginative spark who brings joy and surprises.
+          </label>
+        </div>
+
+        <div class="question-block">
+          <p class="question-title">4. Which classic channel mood feels most like you?</p>
+          <label class="option-row">
+            <input type="radio" name="q4" value="Finn" required />
+            Action & Adventure quests (Spacetoon / Cartoon Network).
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q4" value="BMO" />
+            Lighthearted comedy & retro arcade fun.
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q4" value="Dexter" />
+            Science, gadgets, and clever inventions.
+          </label>
+        </div>
+
+        <button type="submit" class="submit-btn">See My Result & Save</button>
+      </form>
+
+      <div id="resultBox" class="result-box">
+        <p class="result-title" id="resultTitle"></p>
+        <p class="result-desc" id="resultDesc"></p>
+        <p class="saved-note" id="savedNote"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/personality_quiz.js"></script>
+</body>
+</html>

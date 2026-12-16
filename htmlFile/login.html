@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - Cartoon Archive</title>
+    <link rel="stylesheet" href="../css/register.css"/>
+</head>
+<body>
+    <div class="register-layout">
+        <div class="form-side">
+            <h1>Welcome back</h1>
+            <p class="subtitle">
+                log in to access your favorite, game high scores, and quiz results.
+            </p>
+            <form id="loginForm">
+                <div class="field-group">
+                    <label for="loginEmail">Your email</label>
+                    <input type="email" id="loginEmail" placeholder="example@gmail.com" />
+                    <small class="error-msg" id="loginEmailError"></small>
+                </div>
+
+                <div class="field-group">
+                    <label for="loginPassword">Your Password</label>
+                    <input type="password" id="loginPassword" placeholder="password"/>
+                    <small class="error-msg" id="loginPasswordError"></small>
+                </div>
+
+                <button type="submit" class="submit-btn">log in</button>
+                <p class="form-status" id="loginStatus"></p>
+            </form>
+
+            <p class="switch-auth">
+                Don't have an account? <a href="register.html"> create account</a>
+            </p>
+        </div>
+        <div class="visual-side">
+            <img src="../images/register.jpeg" alt="Adventure Time Treehiuse"/>
+        </div>
+    </div>
+    <script src="../js/login.js"></script>
+</body>
+</html>

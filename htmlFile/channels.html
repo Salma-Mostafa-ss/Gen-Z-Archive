@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Channel Archive</title>
+    <link rel="stylesheet" href="../css/channels.css">
+</head>
+<body>
+    <div class="section-wrapper">
+        <div class="top-nav">
+            <a href="index.html">← Back to Home</a>
+        </div>
+        
+        <h1 class="section-title">Channels Archive</h1>
+
+        <div class="carousel-container">
+            <button class="nav-arrow prev" id="preBtn" aria-label="prev">❯</button>
+            <div class="cards-grid" id="cardsGrid"></div>
+            <button class="nav-arrow next" id="nextBtn" aria-label="nxt">❮</button>
+        </div>
+
+        <div class="dots" id="dotsContainer"></div>
+
+        <div class="details-panel" id="detailsPanel" aria-live="polite">
+            <div class="details-header">
+                <h2 id="detailTitle"></h2>
+                <button class="close-btn" id="closeDetailsBtn">Close</button>
+            </div>
+            <p id="detailHistory"></p>
+            <h3 class="segments-heading">Most popular segments and programs:</h3>
+            <ul class="segments-list" id="segmentsList"></ul>
+        </div>
+    </div>
+    <script src="../js/channels.js"></script>
+</body>
+</html>

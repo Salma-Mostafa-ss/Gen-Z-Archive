@@ -1,0 +1,131 @@
+body{
+            background-image: url(../images/bg\ space.jpg);
+            background-color: rgb(22, 14, 50);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .Planets{
+           position: relative;
+           height: calc(100vh - 190px);
+           min-height: 0;
+        }
+        .Planets div{
+            position: absolute;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .Planets div:hover{
+            transform: scale(1.15);
+        }
+        .Planets img{
+            width: auto;
+            height: 27vh;
+            object-fit: contain;
+            transition: 0.3s;
+            animation: rotate 20s linear infinite;
+        }
+        
+        .Planets p{
+            font-family: 'Lalezar', 'Cairo', sans-serif;  
+            color: blanchedalmond;
+            font-size: 22px;
+            margin-top: 8px;
+        }
+        .Planets .action { top: 4%; left: 6%;}
+        .Planets .zomorda { top: 10%; left: 30%;}
+        .Planets .advanture { top: 4%; left: 54%;}
+        .Planets .abjad { top: 10%; left: 78%;}
+
+        .Planets .sports { top: 56%; left: 5%;}
+        .Planets .movies { top: 60%; left: 30%;}
+        .Planets .comedy { top: 56%; left: 58%;}
+        .Planets .bonbon { top: 60%; left: 80%;}
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px 0;
+}
+
+.top-nav img {
+    height: 62px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0;
+}
+
+.top-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1;
+    margin: 0;
+}
+
+.popup-bg {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.popup-box {
+    background: #4895EF;
+    color: #3A0CA3;
+    width: 90%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    background: #3A0CA3;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.popup-box video {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.popup-box h2 {
+    color: #ece342;
+    margin: 15px 0 8px;
+}
+
+.popup-images {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.popup-images img {
+    width: 30%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}

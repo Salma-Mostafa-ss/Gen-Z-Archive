@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Wall | GenZ Archive</title>
+    
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <style>
+        body {
+            background: url('../images/memory wall bg.jpeg') no-repeat center center;
+            background-size: 100% 100%;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .memory-card {
+            background-color: rgba(255, 255, 255, 0.92);
+            color: #1f1235;
+            border-radius: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="container-fluid" style="padding-left: 5.5%; padding-top: 3.5%;">
+        <div class="row g-3" style="max-width: 66%;">
+            
+            
+            <div class="col-lg-5">
+                <div class="p-4 rounded-4 bg-white text-dark shadow" style="margin-top: 195px;">
+                    <h4 class="fw-bold mb-3">Share Your Memory</h4>
+                    <form id="memory-form">
+                        <div class="mb-3">
+                            <label for="userName" class="form-label fw-bold">Your Name:</label>
+                            <input type="text" id="userName" class="form-control" placeholder="e.g. Sama" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="userMemory" class="form-label fw-bold">Your Memory:</label>
+                            <textarea id="userMemory" class="form-control" rows="4" placeholder="Write your favorite cartoon memory..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 rounded-pill fw-bold" style="background-color: #F72585; border: none;">
+                            Save Memory
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            
+            <div class="col-lg-7">
+                <div class="row g-3 pe-2" id="memories-container" style="max-height: 76vh; overflow-y: auto; margin-top: 10px;">
+                    
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../js/memories_localStorage.js"></script>
+</body>
+</html>

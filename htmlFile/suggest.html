@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suggest a show - Cartoon Archive</title>
+    <link rel="stylesheet" href="../css/suggest.css"/>
+</head>
+<body>
+    <div class="suggest-page">
+    <div class="top-bar">
+      <a href="profile.html">← Back to Profile</a>
+      <a href="index.html">Home</a>
+    </div>
+
+    <div class="suggest-grid">
+      <div class="form-side full-card">
+        <h1>Suggest a Cartoon</h1>
+        <p class="subtitle">Share a classic cartoon or movie you'd love to see in the archive.</p>
+
+        <form id="suggestForm" novalidate>
+          <div class="field-group">
+            <label for="showTitle">Show / Movie Name</label>
+            <input type="text" id="showTitle" placeholder="e.g., Courage the Cowardly Dog" />
+            <small class="error-msg" id="titleError"></small>
+          </div>
+
+          <div class="field-group">
+            <label for="showChannel">Channel / Category</label>
+            <select id="showChannel">
+              <option value="">Select channel or category</option>
+              <option value="Spacetoon">Spacetoon</option>
+              <option value="MBC3">MBC3</option>
+              <option value="Cartoon Network">Cartoon Network</option>
+              <option value="Majid">Majid</option>
+              <option value="Movies">Movies</option>
+              <option value="Other">Other</option>
+            </select>
+            <small class="error-msg" id="channelError"></small>
+          </div>
+
+          <div class="field-group">
+            <label for="showNotes">Notes / Memory (Optional)</label>
+            <textarea id="showNotes" placeholder="Why is this show special or memorable?"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit Suggestion</button>
+          <p class="form-status" id="suggestStatus"></p>
+        </form>
+      </div>
+
+      <section class="suggestions-box">
+        <h2>Submitted Suggestions</h2>
+        <div id="suggestionsList" class="suggestion-list"></div>
+        <p id="emptySuggestionsMsg" class="subtitle" style="margin-top: 8px;">No suggestions submitted yet.</p>
+      </section>
+    </div>
+  </div>
+
+  <script src="../js/suggest.js"></script>
+</body>
+</html>

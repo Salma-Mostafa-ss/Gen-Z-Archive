@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile & Favorites - Cartoon Archive</title>
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+<body>
+    <header class="profile-header">
+        <div>
+            <h1 id="userNameTitle">Welcome</h1>
+            <p id="userEmailText" class="muted-text"></p>
+        </div>
+        <div class="header-actions">
+            <a href="suggest.html" class="nav-link">Suggest a show</a>
+            <a href="login.html" class="nav-link secondary" id="authActionBtn">Log In</a>
+        </div>
+    </header>
+
+    <div class="profile-container">
+        <div class="stats-grid" aria-label="User stats">
+            <div class="stat-card">
+                <span class="stat-label">Guessing Game High Score</span>
+                <strong class="stat-value" id="highScoreValue">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-label">Personality Quiz Result</span>
+                <strong class="stat-value" id="personalityValue">Not taken yet</strong>
+            </div>
+        </div>
+
+        <div class="favorites-section">
+            <div class="section-head">
+                <h2>My Favorites</h2>
+                <span id="favoritesCount" class="badge">0 items</span>
+            </div>
+
+            <div id="favoritesList" class="favorites-grid"></div>
+            <p id="emptyFavoritesMsg" class="empty-msg">No shows in your favorites yet.</p>
+        </div>
+    </div>
+
+    <script src="../js/profile.js"></script>
+</body>
+</html>

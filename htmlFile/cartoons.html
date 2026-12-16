@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <title>Cartoons | GenZ Archive</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            
+            background: url('../images/cartoons background.jpeg') no-repeat center center;
+            background-size: 100% 100%;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        
+        .frames-wrapper {
+            position: absolute;
+            top: 26.8%;
+            left: 13.2%;
+            width: 73.6%;
+            height: 49.2%;
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch;
+        }
+
+        
+        .slot-card {
+            width: 28.2%; 
+            height: 100%;
+            border-radius: 18px;
+            background-color: rgba(255, 255, 255, 0.92);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 12px rgba(214, 51, 132, 0.2);
+            transition: transform 0.25s ease;
+        }
+
+        .slot-card:hover {
+            transform: scale(1.02);
+        }
+
+        .slot-card img {
+            width: 100%;
+            height: 62%;
+            object-fit: cover;
+        }
+
+        .slot-card-body {
+            height: 38%;
+            padding: 10px 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+        }
+
+        .slot-card-title {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: #9d174d;
+            margin: 0;
+        }
+
+        .slot-card-channel {
+            font-size: 0.8rem;
+            color: #6b7280;
+            margin: 0;
+        }
+
+        .btn-pink-sm {
+            background-color: #ec4899;
+            color: white;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 5px 16px;
+            border-radius: 50px;
+            text-decoration: none;
+            border: none;
+        }
+
+        .btn-pink-sm:hover {
+            background-color: #db2777;
+            color: white;
+        }
+
+        
+        .filter-bar-position {
+            position: absolute;
+            bottom: 6.5%;
+            left: 46%;
+            width: 34%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        
+        input[type="range"]::-webkit-slider-thumb {
+            background: #facc15;
+            border: 2px solid #9d174d;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="frames-wrapper" id="cartoons-grid"></div>
+
+    
+    <div class="filter-bar-position">
+        <div class="d-flex justify-content-between w-100 fw-bold small mb-1" style="color: #9d174d;">
+            <span>CN</span>
+            <span>MBC3</span>
+            <span>SpaceToon</span>
+            <span>Baream</span>
+        </div>
+        <input type="range" class="form-range" min="0" max="3" step="1" value="0" id="channelSlider">
+    </div>
+
+    <script src="../js/cartoons.js"></script>
+</body>
+</html>
