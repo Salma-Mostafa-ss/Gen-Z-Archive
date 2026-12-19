@@ -18,6 +18,21 @@ window.addEventListener("DOMContentLoaded", function () {
   }
 
   const currentUser = safeParse("currentUser", null);
+
+  function getFallbackUserScopeId() {
+    const id =
+      (currentUser && (currentUser.email || currentUser.id || currentUser.username || currentUser.name)) ||
+      "guest";
+    return String(id).trim().toLowerCase().replace(/[^a-z0-9._-]/g, "_");
+  }
+
+  function getScopedKey(baseKey) {
+    if (typeof scopedKey === "function") {
+      return scopedKey(baseKey);
+    }
+    return `genz_${getFallbackUserScopeId()}_${baseKey}`;
+  }
+
   if (currentUser && currentUser.name) {
     userNameTitle.textContent = `Welcome, ${currentUser.name}`;
     userEmailText.textContent = currentUser.email || "";
@@ -35,32 +50,37 @@ window.addEventListener("DOMContentLoaded", function () {
     authActionBtn.href = "login.html";
   }
 
+  const triviaScoreKey = getScopedKey("triviaHighScore");
+  const guessScoreKey = getScopedKey("guessHighScore");
+  const legacyScoreKey = getScopedKey("highScore");
+  const guessingScoreKey = getScopedKey("guessingHighScore");
+
   const rawScore =
-    localStorage.getItem("guessHighScore") ??
-    localStorage.getItem("highScore") ??
-    localStorage.getItem("guessingHighScore") ??
+    localStorage.getItem(triviaScoreKey) ??
+    localStorage.getItem(guessScoreKey) ??
+    localStorage.getItem(legacyScoreKey) ??
+    localStorage.getItem(guessingScoreKey) ??
     0;
-  const parsedScore = typeof rawScore === "string" && rawScore.startsWith("{")
-    ? (safeParse("guessHighScore", {}).score ?? 0)
-    : Number(rawScore) || 0;
+
+  const parsedScore =
+    typeof rawScore === "string" && rawScore.trim().startsWith("{")
+      ? (safeParse(triviaScoreKey, safeParse(guessScoreKey, {})).score ?? 0)
+      : Number(rawScore) || 0;
   highScoreValue.textContent = parsedScore;
 
+  const quizKey = getScopedKey("personalityQuizResult");
   const rawPersonality =
-    localStorage.getItem("personalityQuizResult") ??
-    localStorage.getItem("personalityResult") ??
-    localStorage.getItem("quizResult") ??
     (currentUser && currentUser.personalityQuizResult) ??
+    localStorage.getItem(quizKey) ??
     "";
 
   let personalityText = "Not taken yet";
   if (rawPersonality) {
     if (typeof rawPersonality === "object") {
-      personalityText = rawPersonality.title || rawPersonality.name || rawPersonality.result || "Completed";
+      personalityText =
+        rawPersonality.title || rawPersonality.name || rawPersonality.result || "Completed";
     } else if (String(rawPersonality).trim().startsWith("{")) {
-      const pObj =
-        safeParse("personalityQuizResult", null) ||
-        safeParse("personalityResult", null) ||
-        safeParse("quizResult", null);
+      const pObj = safeParse(quizKey, null);
       personalityText = (pObj && (pObj.title || pObj.name || pObj.result)) || "Completed";
     } else {
       personalityText = String(rawPersonality);
@@ -69,10 +89,11 @@ window.addEventListener("DOMContentLoaded", function () {
   personalityValue.textContent = personalityText;
 
   const favKeyCandidates = ["favorites", "myFavorites", "favoriteShows"];
-  let activeFavKey = "favorites";
+  const scopedFavKeys = favKeyCandidates.map((k) => getScopedKey(k));
+  let activeFavKey = scopedFavKeys[0];
   let favorites = [];
 
-  for (const key of favKeyCandidates) {
+  for (const key of scopedFavKeys) {
     const val = safeParse(key, null);
     if (Array.isArray(val)) {
       activeFavKey = key;

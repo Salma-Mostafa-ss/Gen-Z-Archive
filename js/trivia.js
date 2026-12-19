@@ -33,7 +33,8 @@ let timeLeft = 10;
 let timerInterval;
 
 
-let highScore = Number(localStorage.getItem("triviaHighScore")) || 0;
+const highScoreKey = typeof scopedKey === "function" ? scopedKey("triviaHighScore") : "triviaHighScore";
+let highScore = Number(localStorage.getItem(highScoreKey)) || 0;
 document.getElementById("high-score-val").textContent = highScore;
 
 const timerEl = document.getElementById("timer-val");
@@ -120,10 +121,10 @@ function endGame() {
 
     if (score > highScore) {
         highScore = score;
-        localStorage.setItem("triviaHighScore", highScore);
+        localStorage.setItem(highScoreKey, String(highScore));
         document.getElementById("high-score-val").textContent = highScore;
     }
-
+    
     document.getElementById("quiz-area").classList.add("d-none");
     document.getElementById("result-area").classList.remove("d-none");
     document.getElementById("final-score").textContent = score;

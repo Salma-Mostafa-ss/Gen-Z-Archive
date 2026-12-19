@@ -43,7 +43,8 @@ window.addEventListener("DOMContentLoaded", function () {
 
     const info = CHARACTER_INFO[winner];
 
-    localStorage.setItem("personalityQuizResult", info.label);
+    const quizKey = typeof scopedKey === "function" ? scopedKey("personalityQuizResult") : "personalityQuizResult";
+    localStorage.setItem(quizKey, info.label);
 
     try {
       const currentUser = JSON.parse(localStorage.getItem("currentUser") || "null");
@@ -51,9 +52,7 @@ window.addEventListener("DOMContentLoaded", function () {
         currentUser.personalityQuizResult = info.label;
         localStorage.setItem("currentUser", JSON.stringify(currentUser));
       }
-    } catch (err) {
-      
-    }
+    } catch (err) {}
 
     resultTitle.textContent = "Your Match: " + info.label;
     resultDesc.textContent = info.desc;
